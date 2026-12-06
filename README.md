@@ -1,8 +1,8 @@
 # DUSTLINE — a rover survey of the terminator
 
-[![make.fun competition](https://make.fun/badge/best-space-exploration-game-20261204-1200)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
-[![make.fun rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/rank/zziayindu/best-space-exploration-game-20261204-v3)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
-[![make.fun reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/reward/zziayindu/best-space-exploration-game-20261204-v3)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/zziayindu/best-space-exploration-game-20261204-v3/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/zziayindu/best-space-exploration-game-20261204-v3/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
 
 Entry for the [make.fun best space exploration game competition](https://make.fun/bounty/best-space-exploration-game-20261204-1200).
 
